@@ -1,7 +1,7 @@
 # Registry changelog
 
-- Generated at: 2026-12-06T15:38:42.992Z
-- Previous digest: 16c6313ed5a254ec2d9f7fdd7776a6d09083df9c2f5fd5dd1be178ff1a52d422
-- New digest: 30fc67e9bd0d537a02050097fce7e66cc11294312b2e54b9368eea2593039a79
-- Model count: 4649 -> 4657
+- Generated at: 2026-12-07T19:11:58.107Z
+- Previous digest: 30fc67e9bd0d537a02050097fce7e66cc11294312b2e54b9368eea2593039a79
+- New digest: 61e904f1b2d89a0686de92c64a42f6f5b1fa6aea3acb3ea5ac494bde5270c2ff
+- Model count: 4657 -> 4670
 - Warnings: (none)
